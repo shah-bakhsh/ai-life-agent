@@ -1,0 +1,7 @@
+backend/venv/
+backend/__pycache__/
+backend_output.log
+frontend_output.log
+frontend/node_modules/
+frontend/.next/
+*.log
